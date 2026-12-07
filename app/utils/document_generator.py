@@ -8,7 +8,7 @@ from typing import Dict, Optional
 import jinja2
 from django.conf import settings
 from django.template.loader import render_to_string
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from python_odt_template import ODTTemplate
 from python_odt_template.jinja import get_odt_renderer
 from weasyprint import HTML
